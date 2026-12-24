@@ -4,25 +4,31 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pedro Bezerra — consertos, vídeos e criações</title>
-<meta name="description" content="Pedro Bezerra, de Ananindeua (PA): conserto de notebooks e impressoras, canal no YouTube com tutoriais, e criações em software livre como o ChatToon e o jogo Corrida de Moto em Ananindeua.">
+<meta name="description" content="Pedro Bezerra, de Ananindeua (PA): conserto de notebooks e impressoras, canal no YouTube com tutoriais, e criações em software livre como o ChatToon, o Dublador de Vídeos e o jogo Corrida de Moto em Ananindeua.">
 <style>
   :root { --fundo:#0f172a; --cartao:#1e293b; --texto:#e2e8f0; --suave:#94a3b8; --verde:#22c55e; }
   * { box-sizing:border-box; margin:0; padding:0; }
   body { font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--fundo); color:var(--texto); line-height:1.6; }
-  .faixa { max-width:860px; margin:0 auto; padding:0 20px; }
+  .faixa { max-width:920px; margin:0 auto; padding:0 20px; }
   header { text-align:center; padding:64px 20px 40px; }
   header h1 { font-size:2.4rem; line-height:1.2; }
   header p { color:var(--suave); margin-top:12px; font-size:1.1rem; }
+  nav { text-align:center; padding-bottom:8px; }
+  nav a { margin:0 10px; font-weight:600; }
   section { padding:28px 0; }
-  h2 { font-size:1.5rem; margin-bottom:14px; }
-  .grade { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
-  .cartao { background:var(--cartao); border-radius:14px; padding:20px; }
+  h2 { font-size:1.5rem; margin-bottom:6px; }
+  .intro-secao { color:var(--suave); margin-bottom:16px; }
+  .grade { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .cartao { background:var(--cartao); border-radius:14px; padding:20px; display:flex; flex-direction:column; }
   .cartao h3 { margin-bottom:8px; font-size:1.1rem; }
-  .cartao p { color:var(--suave); font-size:.95rem; }
+  .cartao p { color:var(--suave); font-size:.95rem; margin-bottom:8px; }
+  .cartao .feito { color:var(--texto); font-size:.9rem; }
+  .cartao .links { margin-top:auto; padding-top:8px; }
+  .cartao img.capa { width:100%; border-radius:10px; margin-bottom:12px; }
   a { color:var(--verde); text-decoration:none; }
   a:hover { text-decoration:underline; }
   .botao { display:inline-block; background:var(--verde); color:#052e16; font-weight:700;
-           padding:12px 22px; border-radius:999px; margin-top:14px; }
+           padding:12px 22px; border-radius:999px; margin-top:6px; }
   .botao:hover { text-decoration:none; filter:brightness(1.1); }
   footer { text-align:center; color:var(--suave); padding:40px 20px 56px; font-size:.9rem; }
 </style>
@@ -33,79 +39,133 @@
   <p>Consertos, vídeos e criações — de Ananindeua, no Pará, para o mundo.</p>
 </header>
 
+<nav class="faixa">
+  <a href="#sobre">Sobre</a>
+  <a href="#projetos">Projetos</a>
+  <a href="#canais">Canais e blogs</a>
+  <a href="#trabalhos">Trabalhos</a>
+</nav>
+
 <main class="faixa">
-  <section>
-    <h2>Quem sou eu</h2>
+  <section id="sobre">
+    <h2>Sobre</h2>
     <p>Sou técnico de bancada em Ananindeua (PA). Conserto notebooks,
     impressoras e computadores, e mostro o passo a passo no meu canal no
     YouTube, para quem quer resolver o problema em casa antes de gastar.
-    Nas horas vagas, crio programas e jogos em software livre.</p>
+    Também administro o canal Dezinha DIY, de artesanato com miçangas.
+    Nas horas vagas, crio programas, sistemas e jogos em software livre —
+    quase sempre nascendo de uma necessidade real da bancada ou dos canais.</p>
   </section>
 
-  <section>
-    <h2>Meus canais e blogs</h2>
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <p class="intro-secao">Programas e jogos que criei ou ajudei a construir,
+    todos em software livre.</p>
     <div class="grade">
       <div class="cartao">
-        <h3>▶️ Pedro Bezerra no YouTube</h3>
-        <p>Tutoriais de conserto: teclado de notebook, erros de impressora,
-        PC sem vídeo e muito mais.</p>
-        <p><a href="https://www.youtube.com/@pedro_bezerra">youtube.com/@pedro_bezerra</a></p>
+        <h3>👽 ChatToon</h3>
+        <p>Coapresentador 3D para lives: lê o chat do YouTube, Twitch e
+        TikTok, responde com IA local (Ollama) e fala com voz sintetizada.</p>
+        <p class="feito"><strong>O que eu fiz:</strong> a ideia foi minha e
+        minhas contribuições — ditado por voz e coleção de personagens
+        personalizados — foram incorporadas ao projeto original, do Rafael
+        Ruscher. GPL-3.0.</p>
+        <p class="links"><a href="https://github.com/pedro-tj/ChatToon">github.com/pedro-tj/ChatToon</a></p>
       </div>
       <div class="cartao">
-        <h3>🧵 Dezinha DIY</h3>
-        <p>Canal que administro, de acessórios artesanais com miçangas e
-        pérolas: pulseiras, colares e brincos feitos à mão.</p>
-        <p><a href="https://www.youtube.com/@Dezinha_diy">youtube.com/@Dezinha_diy</a></p>
+        <h3>🐾 Personagens do ChatToon</h3>
+        <p>Coleção de personagens personalizados prontos para entrar no
+        elenco do ChatToon: é colar o código e o personagem aparece.</p>
+        <p class="feito"><strong>O que eu fiz:</strong> criei os 13
+        personagens da coleção — capivara, arara-azul, onça-pintada
+        amazônica, vaquinha branca, robôs e outros.</p>
+        <p class="links"><a href="https://github.com/pedro-tj/chattoon-personagens">github.com/pedro-tj/chattoon-personagens</a></p>
       </div>
       <div class="cartao">
-        <h3>🖨️ Recarga de Toner Belém e Ananindeua</h3>
-        <p>Blog com tutoriais de impressoras, recarga de toner e manutenção.</p>
-        <p><a href="https://recargadetonerananindeua.blogspot.com/">recargadetonerananindeua.blogspot.com</a></p>
+        <h3>🎙️ Dublador de Vídeos</h3>
+        <p>O YouTube só dubla vídeos em português para inglês e espanhol.
+        Este programa gera a faixa dublada em italiano, francês, alemão,
+        espanhol e inglês a partir das legendas, sincronizada e pronta
+        para subir no YouTube Studio.</p>
+        <p class="feito"><strong>O que eu fiz:</strong> criei o programa com
+        interface gráfica, tradução e voz online ou totalmente offline no
+        BigLinux.</p>
+        <p class="links"><a href="https://github.com/pedro-tj/dublador-de-videos">github.com/pedro-tj/dublador-de-videos</a></p>
       </div>
       <div class="cartao">
-        <h3>📝 Inforecarga</h3>
-        <p>Mais tutoriais e dicas de informática e impressoras.</p>
-        <p><a href="https://inforecarga.blogspot.com/">inforecarga.blogspot.com</a></p>
+        <h3>🌿 Gestão Ambiental</h3>
+        <p>Sistema para consultoria ambiental controlar clientes, projetos,
+        licenças e condicionantes, prazos de vencimento e financeiro —
+        sem depender de planilhas soltas.</p>
+        <p class="feito"><strong>O que eu fiz:</strong> construí o sistema
+        completo, com versão local offline em Python e módulo de auditorias
+        por base.</p>
+        <p class="links"><a href="https://github.com/pedro-tj/gestao-ambiental">github.com/pedro-tj/gestao-ambiental</a></p>
       </div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Minhas criações</h2>
-    <div class="grade">
       <div class="cartao">
+        <h3>🪨 Gestão Marmoraria</h3>
+        <p>Sistema para marmoraria organizar clientes, orçamentos, produção,
+        estoque de chapas, financeiro e agenda num lugar só.</p>
+        <p class="feito"><strong>O que eu fiz:</strong> construí o sistema
+        completo, com versão local offline em Python.</p>
+        <p class="links"><a href="https://github.com/pedro-tj/gestao-marmoraria">github.com/pedro-tj/gestao-marmoraria</a></p>
+      </div>
+      <div class="cartao">
+        <img class="capa" src="assets/capa-corrida-moto.webp"
+             alt="Capa do jogo Corrida de Moto em Ananindeua: motoqueiro pilotando por uma avenida da cidade">
         <h3>🏍️ Corrida de Moto em Ananindeua</h3>
         <p>Jogo no navegador: pilote da Cidade Nova rumo à BR-316 desviando
         do trânsito e coletando ferramentas e açaí. Pedestres e animais
         sempre desviam a tempo — a moto nunca atropela ninguém. Correndo
         bastante, o dia vira noite e o farol acende.</p>
-        <a class="botao" href="https://pedro-tj.github.io/corrida-de-moto-em-ananindeua/">▶ Jogar grátis</a>
+        <p class="links">
+          <a class="botao" href="https://pedro-tj.github.io/corrida-de-moto-em-ananindeua/">▶ Jogar grátis</a><br>
+          <a href="https://github.com/pedro-tj/corrida-de-moto-em-ananindeua">código no GitHub</a>
+        </p>
+      </div>
+    </div>
+    <p style="margin-top:16px">Também já fiz um jogo de caça-palavras em
+    português, com temas de tecnologia, animais, frutas e Belém e Pará.
+    Mais experimentos em software livre estão no meu
+    <a href="https://github.com/pedro-tj">GitHub</a>.</p>
+  </section>
+
+  <section id="canais">
+    <h2>Canais e blogs</h2>
+    <div class="grade">
+      <div class="cartao">
+        <h3>▶️ Pedro Bezerra no YouTube</h3>
+        <p>Tutoriais de conserto: teclado de notebook, erros de impressora,
+        PC sem vídeo e muito mais.</p>
+        <p class="links"><a href="https://www.youtube.com/@pedro_bezerra">youtube.com/@pedro_bezerra</a></p>
       </div>
       <div class="cartao">
-        <h3>👽 ChatToon</h3>
-        <p>Coapresentador 3D para lives: lê o chat do YouTube, Twitch e
-        TikTok, responde com IA local (Ollama) e fala com voz sintetizada.
-        Software livre, GPL-3.0.</p>
-        <p><a href="https://github.com/pedro-tj/ChatToon">github.com/pedro-tj/ChatToon</a></p>
+        <h3>🧵 Dezinha DIY no YouTube</h3>
+        <p>Canal que administro, de acessórios artesanais com miçangas e
+        pérolas: pulseiras, colares e brincos feitos à mão.</p>
+        <p class="links"><a href="https://www.youtube.com/@Dezinha_diy">youtube.com/@Dezinha_diy</a></p>
       </div>
       <div class="cartao">
-        <h3>🇮🇹 Dublador Italiano</h3>
-        <p>Programa que gera a faixa de áudio dublada de um vídeo a partir
-        das legendas — italiano, francês, alemão, espanhol e inglês —
-        sincronizada com o vídeo, pronta para subir no YouTube Studio.</p>
-        <p><a href="https://github.com/pedro-tj/dublador-italiano">github.com/pedro-tj/dublador-italiano</a></p>
+        <h3>🖨️ Recarga de Toner Belém e Ananindeua</h3>
+        <p>Blog com tutoriais de impressoras, recarga de toner e manutenção.</p>
+        <p class="links"><a href="https://recargadetonerananindeua.blogspot.com/">recargadetonerananindeua.blogspot.com</a></p>
       </div>
       <div class="cartao">
-        <h3>💻 Mais projetos</h3>
-        <p>Sistemas de gestão, personagens para o ChatToon e outros
-        experimentos em software livre estão no meu GitHub.</p>
-        <p><a href="https://github.com/pedro-tj">github.com/pedro-tj</a></p>
+        <h3>📝 Inforecarga</h3>
+        <p>Mais tutoriais e dicas de informática e impressoras.</p>
+        <p class="links"><a href="https://inforecarga.blogspot.com/">inforecarga.blogspot.com</a></p>
+      </div>
+      <div class="cartao">
+        <h3>🧵 Dezinha DIY (blog)</h3>
+        <p>Passo a passo das peças do canal em texto: materiais, medidas e
+        o vídeo de cada tutorial.</p>
+        <p class="links"><a href="https://dezinha-diy.blogspot.com/">dezinha-diy.blogspot.com</a></p>
       </div>
     </div>
   </section>
 
-  <section>
-    <h2>Meu trabalho</h2>
+  <section id="trabalhos">
+    <h2>Trabalhos em Belém e Ananindeua</h2>
     <p>Atendo em Belém e Ananindeua com conserto e manutenção de notebooks,
     impressoras e computadores. Nos vídeos e blogs acima você encontra os
     problemas mais comuns explicados passo a passo — e, se o seu caso for
@@ -114,7 +174,8 @@
 </main>
 
 <footer>
-  <p>Pedro Bezerra — Ananindeua, Pará · Feito com software livre</p>
+  <p>Pedro Bezerra — Ananindeua, Pará · Feito com software livre ·
+  <a href="https://github.com/pedro-tj">github.com/pedro-tj</a></p>
 </footer>
 </body>
 </html>
